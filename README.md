@@ -75,3 +75,75 @@ pip install pandas numpy matplotlib
 ```bash
 python3 python/data_analysis.py
 ```
+# E-Commerce Sales Analytics Dashboard
+
+## Project Overview
+An interactive E-Commerce Sales Analytics Dashboard built using Python, Pandas, and Streamlit. It helps analyze sales, profit, orders, and product performance through interactive charts and filters.
+
+## Features
+- Total Sales, Total Profit, Total Orders, and Total Quantity KPIs
+- Sales analysis by Category and Region
+- Monthly Sales Trend
+- Top 10 Products by Sales
+- Profit analysis by Sub-Category
+- Interactive filters for Region, Category, and Year
+- Dataset preview
+
+## Technologies Used
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Streamlit
+
+## Project Structure
+
+```text
+E-Commerce-Sales-Analytics/
+├── data/
+│   └── ecommerce_sales.csv
+├── dashboard/
+│   └── app.py
+├── python/
+│   └── data_analysis.py
+├── sql/
+│   └── analysis.sql
+├── requirements.txt
+└── README.md
+```
+
+## Installation and Setup
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/praman0024/E-Commerce-Sales-Analytics.git
+cd E-Commerce-Sales-Analytics
+```
+
+2. Create and activate a virtual environment:
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+```
+
+3. Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+4. Run the dashboard:
+
+```bash
+python3 -m streamlit run dashboard/app.py
+```
+
+## Project Goal
+To practice data analysis, data visualization, SQL queries, and interactive dashboard development using an e-commerce sales dataset.
+
+## Author
+Praman Patel
+
+GitHub: [praman0024](https://github.com/praman0024)
