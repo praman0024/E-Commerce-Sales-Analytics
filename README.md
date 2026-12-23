@@ -1,149 +1,85 @@
-# E-Commerce Sales Analytics
+📊 E-Commerce Sales Analytics
 
-## 📊 Project Overview
+An end-to-end data analytics project focused on analyzing e-commerce sales, profit, customer orders, and product performance using Python, SQL, Pandas, and Streamlit.
 
-This project analyzes an e-commerce sales dataset using Python, Pandas, and Matplotlib.
+🎯 Project Goal
 
-The goal is to understand sales, profit, product categories, sub-categories, and yearly performance.
+To analyze e-commerce sales data, identify business trends, understand product performance, and build an interactive dashboard for business insights.
 
-## 🛠️ Technologies Used
+🛠️ Technologies Used
 
 - Python
 - Pandas
 - NumPy
 - Matplotlib
-- Git & GitHub
-
-## 📁 Dataset
-
-The dataset contains 9,994 e-commerce sales records.
-
-It includes information about:
-
-- Orders
-- Customers
-- Products
-- Categories
-- Sales
-- Quantity
-- Discount
-- Profit
-- Order and shipping dates
-
-## 🔍 Analysis Performed
-
-The project includes:
-
-- Data type checking
-- Missing value analysis
-- Basic statistical analysis
-- Sales and profit by category
-- Sales and profit by sub-category
-- Sales and profit by year
-- Data visualization using Matplotlib
-
-## 📈 Visualizations
-
-The project includes charts for:
-
-1. Sales and Profit by Category
-2. Sales by Year
-3. Profit by Sub-Category
-
-## 🚀 How to run
-
-### 1. Clone the repository
-
-```bash
-git clone https://github.com/praman0024/E-Commerce-Sales-Analytics.git
-```
-
-### 2. Go to the project folder
-
-```bash
-cd E-Commerce-Sales-Analytics
-```
-
-### 3. Install required libraries
-
-```bash
-pip install pandas numpy matplotlib
-```
-
-### 4. Run the analysis
-
-```bash
-python3 python/data_analysis.py
-```
-# E-Commerce Sales Analytics Dashboard
-
-## Project Overview
-An interactive E-Commerce Sales Analytics Dashboard built using Python, Pandas, and Streamlit. It helps analyze sales, profit, orders, and product performance through interactive charts and filters.
-
-## Features
-- Total Sales, Total Profit, Total Orders, and Total Quantity KPIs
-- Sales analysis by Category and Region
-- Monthly Sales Trend
-- Top 10 Products by Sales
-- Profit analysis by Sub-Category
-- Interactive filters for Region, Category, and Year
-- Dataset preview
-
-## Technologies Used
-- Python
-- Pandas
-- NumPy
-- Matplotlib
+- MySQL
 - Streamlit
+- Git and GitHub
 
-## Project Structure
+📁 Project Structure
 
-```text
 E-Commerce-Sales-Analytics/
+│
 ├── data/
 │   └── ecommerce_sales.csv
-├── dashboard/
-│   └── app.py
+│
 ├── python/
 │   └── data_analysis.py
+│
 ├── sql/
 │   └── analysis.sql
+│
+├── dashboard/
+│   ├── app.py
+│   └── dashboard.png
+│
 ├── requirements.txt
 └── README.md
-```
 
-## Installation and Setup
+📈 Dashboard Features
 
-1. Clone the repository:
+- Total Sales, Total Profit, Total Orders, and Total Quantity.
+- Sales by Category.
+- Sales by Region.
+- Monthly Sales Trend.
+- Top 10 Products by Sales.
+- Profit by Sub-Category.
+- Interactive Region, Category, and Year filters.
+- Filtered sales data preview.
 
-```bash
-git clone https://github.com/praman0024/E-Commerce-Sales-Analytics.git
+📷 Dashboard Preview
+
+"E-Commerce Sales Dashboard" (dashboard/dashboard.png)
+
+🚀 How to Run
+
+1. Clone the repository
+
+git clone git@github.com:praman0024/E-Commerce-Sales-Analytics.git
+
+2. Navigate to the project
+
 cd E-Commerce-Sales-Analytics
-```
 
-2. Create and activate a virtual environment:
+3. Create a virtual environment
 
-```bash
 python3 -m venv .venv
 source .venv/bin/activate
-```
 
-3. Install dependencies:
+4. Install dependencies
 
-```bash
 pip install -r requirements.txt
-```
 
-4. Run the dashboard:
+5. Run the dashboard
 
-```bash
 python3 -m streamlit run dashboard/app.py
-```
 
-## Project Goal
-To practice data analysis, data visualization, SQL queries, and interactive dashboard development using an e-commerce sales dataset.
+👨‍💻 Author
 
-## Author
 Praman Patel
 
-GitHub: [praman0024](https://github.com/praman0024)
+GitHub: "praman0024" (https://github.com/praman0024)
+
+---
+
+Built with Python, SQL, Pandas, and Streamlit.
